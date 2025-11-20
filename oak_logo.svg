@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <!-- Background and gradient definitions -->
+  <defs>
+    <linearGradient id="treeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a2e5c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a5ba3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="trunkGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#072448;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a3d7c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Tree roots -->
+  <path d="M220 380 C200 400 180 410 160 415 C190 405 220 400 250 400 C280 400 310 405 340 415 C320 410 300 400 280 380" fill="#0a3d7c" />
+  
+  <!-- Analytics/ML Trunk with decreasing width blocks -->
+  <!-- Base Trunk -->
+  <rect x="235" y="260" width="30" height="120" fill="url(#trunkGradient)" />
+  
+  <!-- Trunk Block 1 - Binary/Data symbol -->
+  <rect x="230" y="260" width="40" height="30" fill="#083369" stroke="#b3d4ff" stroke-width="1" />
+  <text x="250" y="280" font-family="Courier New" font-size="14" text-anchor="middle" fill="#ffffff">10</text>
+  <text x="250" y="290" font-family="Courier New" font-size="14" text-anchor="middle" fill="#ffffff">01</text>
+  
+  <!-- Trunk Block 2 - Network/Neural symbol -->
+  <rect x="232" y="290" width="36" height="30" fill="#083369" stroke="#b3d4ff" stroke-width="1" />
+  <!-- Simple neural network representation -->
+  <circle cx="240" cy="300" r="3" fill="#63b3ed" />
+  <circle cx="260" cy="300" r="3" fill="#63b3ed" />
+  <circle cx="240" cy="310" r="3" fill="#63b3ed" />
+  <circle cx="260" cy="310" r="3" fill="#63b3ed" />
+  <line x1="240" y1="300" x2="260" y2="300" stroke="#ffffff" stroke-width="1" />
+  <line x1="240" y1="300" x2="260" y2="310" stroke="#ffffff" stroke-width="1" />
+  <line x1="240" y1="310" x2="260" y2="300" stroke="#ffffff" stroke-width="1" />
+  <line x1="240" y1="310" x2="260" y2="310" stroke="#ffffff" stroke-width="1" />
+  
+  <!-- Trunk Block 3 - Analytics/Chart symbol -->
+  <rect x="234" y="320" width="32" height="30" fill="#083369" stroke="#b3d4ff" stroke-width="1" />
+  <!-- Bar chart icon -->
+  <rect x="238" y="330" width="4" height="15" fill="#63b3ed" />
+  <rect x="244" y="335" width="4" height="10" fill="#63b3ed" />
+  <rect x="250" y="325" width="4" height="20" fill="#63b3ed" />
+  <rect x="256" y="340" width="4" height="5" fill="#63b3ed" />
+  
+  <!-- Trunk Block 4 - Algorithm/Flow symbol -->
+  <rect x="236" y="350" width="28" height="30" fill="#083369" stroke="#b3d4ff" stroke-width="1" />
+  <!-- Algorithm flow icon -->
+  <polygon points="250,355 245,360 250,365 255,360" fill="#63b3ed" />
+  <line x1="250" y1="365" x2="250" y2="370" stroke="#ffffff" stroke-width="1" />
+  <rect x="245" y="370" width="10" height="5" fill="none" stroke="#ffffff" stroke-width="1" />
+  
+  <!-- Main tree crown base shape -->
+  <path d="M250 260
+           C290 260 320 240 340 210
+           C360 180 370 150 360 120
+           C350 90 330 70 300 60
+           C270 50 240 55 220 70
+           C200 55 170 50 140 60
+           C110 70 90 90 80 120
+           C70 150 80 180 100 210
+           C120 240 150 260 190 260
+           Z" fill="url(#treeGradient)" opacity="0.7" />
+  
+  <!-- Distinctive Oak Leaves - multiple individual leaves -->
+  <!-- Left side leaves -->
+  <path d="M120 180 C110 170 105 160 110 150 C115 140 125 135 135 140 C145 145 150 155 145 165 C140 175 130 180 120 180 Z" fill="#0a3d7c" />
+  <path d="M150 150 C140 140 135 130 140 120 C145 110 155 105 165 110 C175 115 180 125 175 135 C170 145 160 150 150 150 Z" fill="#0a3d7c" />
+  <path d="M180 130 C170 120 165 110 170 100 C175 90 185 85 195 90 C205 95 210 105 205 115 C200 125 190 130 180 130 Z" fill="#0a3d7c" />
+  <path d="M130 210 C120 200 115 190 120 180 C125 170 135 165 145 170 C155 175 160 185 155 195 C150 205 140 210 130 210 Z" fill="#0a3d7c" />
+  <path d="M160 230 C150 220 145 210 150 200 C155 190 165 185 175 190 C185 195 190 205 185 215 C180 225 170 230 160 230 Z" fill="#0a3d7c" />
+  
+  <!-- Right side leaves -->
+  <path d="M370 180 C380 170 385 160 380 150 C375 140 365 135 355 140 C345 145 340 155 345 165 C350 175 360 180 370 180 Z" fill="#0a3d7c" />
+  <path d="M340 150 C350 140 355 130 350 120 C345 110 335 105 325 110 C315 115 310 125 315 135 C320 145 330 150 340 150 Z" fill="#0a3d7c" />
+  <path d="M310 130 C320 120 325 110 320 100 C315 90 305 85 295 90 C285 95 280 105 285 115 C290 125 300 130 310 130 Z" fill="#0a3d7c" />
+  <path d="M360 210 C370 200 375 190 370 180 C365 170 355 165 345 170 C335 175 330 185 335 195 C340 205 350 210 360 210 Z" fill="#0a3d7c" />
+  <path d="M330 230 C340 220 345 210 340 200 C335 190 325 185 315 190 C305 195 300 205 305 215 C310 225 320 230 330 230 Z" fill="#0a3d7c" />
+  
+  <!-- Top and central leaves -->
+  <path d="M250 100 C260 90 265 80 260 70 C255 60 245 55 235 60 C225 65 220 75 225 85 C230 95 240 100 250 100 Z" fill="#0a3d7c" />
+  <path d="M210 110 C220 100 225 90 220 80 C215 70 205 65 195 70 C185 75 180 85 185 95 C190 105 200 110 210 110 Z" fill="#0a3d7c" />
+  <path d="M290 110 C280 100 275 90 280 80 C285 70 295 65 305 70 C315 75 320 85 315 95 C310 105 300 110 290 110 Z" fill="#0a3d7c" />
+  <path d="M235 150 C245 140 250 130 245 120 C240 110 230 105 220 110 C210 115 205 125 210 135 C215 145 225 150 235 150 Z" fill="#0a3d7c" />
+  <path d="M265 150 C255 140 250 130 255 120 C260 110 270 105 280 110 C290 115 295 125 290 135 C285 145 275 150 265 150 Z" fill="#0a3d7c" />
+  <path d="M250 180 C260 170 265 160 260 150 C255 140 245 135 235 140 C225 145 220 155 225 165 C230 175 240 180 250 180 Z" fill="#0a3d7c" />
+  
+  <!-- Lower center leaves -->
+  <path d="M205 190 C215 180 220 170 215 160 C210 150 200 145 190 150 C180 155 175 165 180 175 C185 185 195 190 205 190 Z" fill="#0a3d7c" />
+  <path d="M295 190 C285 180 280 170 285 160 C290 150 300 145 310 150 C320 155 325 165 320 175 C315 185 305 190 295 190 Z" fill="#0a3d7c" />
+  <path d="M220 220 C230 210 235 200 230 190 C225 180 215 175 205 180 C195 185 190 195 195 205 C200 215 210 220 220 220 Z" fill="#0a3d7c" />
+  <path d="M280 220 C270 210 265 200 270 190 C275 180 285 175 295 180 C305 185 310 195 305 205 C300 215 290 220 280 220 Z" fill="#0a3d7c" />
+  <path d="M250 240 C260 230 265 220 260 210 C255 200 245 195 235 200 C225 205 220 215 225 225 C230 235 240 240 250 240 Z" fill="#0a3d7c" />
+  
+  <!-- Circuit/data pattern overlay in crown -->
+  <g fill="none" stroke="#b3d4ff" stroke-width="1.5" opacity="0.8">
+    <path d="M250 260 L250 150 L200 120 L180 80" />
+    <path d="M250 150 L300 120 L320 80" />
+    <path d="M200 120 L150 110 L120 150" />
+    <path d="M300 120 L350 110 L380 150" />
+    <path d="M250 220 L200 200 L170 210" />
+    <path d="M250 220 L300 200 L330 210" />
+    
+    <!-- Data nodes -->
+    <circle cx="250" cy="150" r="4" fill="#63b3ed" />
+    <circle cx="200" cy="120" r="4" fill="#63b3ed" />
+    <circle cx="300" cy="120" r="4" fill="#63b3ed" />
+    <circle cx="180" cy="80" r="4" fill="#63b3ed" />
+    <circle cx="320" cy="80" r="4" fill="#63b3ed" />
+    <circle cx="150" cy="110" r="4" fill="#63b3ed" />
+    <circle cx="350" cy="110" r="4" fill="#63b3ed" />
+    <circle cx="120" cy="150" r="4" fill="#63b3ed" />
+    <circle cx="380" cy="150" r="4" fill="#63b3ed" />
+    <circle cx="200" cy="200" r="4" fill="#63b3ed" />
+    <circle cx="300" cy="200" r="4" fill="#63b3ed" />
+    <circle cx="170" cy="210" r="4" fill="#63b3ed" />
+    <circle cx="330" cy="210" r="4" fill="#63b3ed" />
+  </g>
+  
+  <!-- Company name -->
+  <text x="250" y="430" font-family="Arial, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#0a3d7c">O.A.K</text>
+  <text x="250" y="455" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#0a3d7c">Optimal Analytics Kernel</text>
+</svg>

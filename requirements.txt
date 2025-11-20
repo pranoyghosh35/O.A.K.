@@ -1,0 +1,44 @@
+# Ensure distutils support via setuptools and wheel
+setuptools>=67.0.0
+wheel>=0.40.0
+
+# Core numeric & data libraries
+numpy==1.26.0                  # Added Python 3.12 support via Meson build :contentReference[oaicite:1]{index=1}
+pandas==2.1.2                  # Officially supports Python 3.12 :contentReference[oaicite:2]{index=2}
+openpyxl==3.1.5
+xlrd >= 2.0.1
+odfpy
+missingno
+scikit-learn
+xgboost
+plotly
+dash
+# Apache Arrow for fast I/O (>=14.0.1 has Python 3.12 wheels)
+pyarrow>=14.0.1                # Security fix & Python 3.12 wheel availability :contentReference[oaicite:3]{index=3}
+
+# FireDucks for accelerated DataFrames
+fireducks==1.2.7               # Latest 1.2.x with Python 3.12 wheels :contentReference[oaicite:4]{index=4}
+
+# Dask for parallel computation
+dask[dataframe]>=2024.5.0     # Drops support for pandas < 2, built against pandas 2.x :contentReference[oaicite:5]{index=5}
+
+dash-bootstrap-components
+
+# Image processing & PDF handling
+opencv-python==4.10.0.82       # No known ABI issues with NumPy 1.26  
+PyMuPDF==1.25.4                # Independent of NumPy/Pandas
+
+streamlit
+pandas
+numpy
+scipy
+langchain-community
+langchain-core
+langchain_experimental
+plotly
+matplotlib
+seaborn
+openpyxl
+openai
+tabulate
+
